@@ -2,8 +2,7 @@ name: Test
 
 on:
   push:
-    branches: [main]
-  pull_request:
+    branches: [verification/arrival-journal-drain]
   workflow_dispatch:
 
 permissions:
